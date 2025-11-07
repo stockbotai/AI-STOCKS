@@ -1,0 +1,8 @@
+
+type,symbol,ltp,change,volume,sector
+gainer,INFY,1432.40,0.65,4570000,Information Technology
+gainer,HDFCBANK,1991.40,0.89,3161551,Financials
+gainer,RELIANCE,1383.30,1.13,7492828,Energy
+loser,ADANIENT,2178.10,-3.33,52802,Industrials
+loser,ADANIGREEN,923.05,-1.46,3524,Utilities
+loser,ADANIPORTS,1325.70,-1.46,15711,Industrials

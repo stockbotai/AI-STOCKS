@@ -1,0 +1,53 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Stocks — Live NSE Top Gainers/Losers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="app-header">
+    <h1>AI Stocks</h1>
+    <div class="controls">
+      <label class="switch">
+        <input id="darkToggle" type="checkbox" checked>
+        <span class="slider"></span>
+      </label>
+      <button id="fetchBtn" class="btn">Fetch Live NSE</button>
+      <button id="downloadCsv" class="btn outline">Download CSV</button>
+      <button id="clearStorage" class="btn warn">Clear Stored Day</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card">
+        <h2>Top Gainers</h2>
+        <div id="gainersWrap" class="table-wrap"></div>
+      </div>
+      <div class="card">
+        <h2>Top Losers</h2>
+        <div id="losersWrap" class="table-wrap"></div>
+      </div>
+    </section>
+
+    <section class="card full">
+      <h2>Sector Snapshot (Top movers)</h2>
+      <div id="sectorWrap" class="table-wrap"></div>
+    </section>
+
+    <section class="card full">
+      <h2>Live Log — Stored Day Data</h2>
+      <div id="logWrap" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Made for you — replace the fetch URL in <code>script.js</code> to point at your NSE-proxy or API. See README for setup.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
